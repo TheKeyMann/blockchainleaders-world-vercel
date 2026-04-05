@@ -1,0 +1,1 @@
+html,body{scroll-behavior:smooth} .sf-menu > li > ul.sub-menu{display:none;position:absolute;background:#fff;padding:12px 0;min-width:180px;box-shadow:0 10px 30px rgba(0,0,0,.08)} .sf-menu > li:hover > ul.sub-menu{display:block} .sf-menu .sub-menu li{list-style:none} .sf-menu .sub-menu a{display:block;padding:8px 20px}
